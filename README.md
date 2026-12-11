@@ -12,6 +12,12 @@ Servidor [MCP](https://modelcontextprotocol.io) que liga o Claude (ou qualquer c
 
 > **Atenção:** publicações são públicas e, pela API, não podem ser apagadas. Leia o [SECURITY.md](SECURITY.md) antes de usar com contas reais.
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Eu queria ver métricas, achar comentários sem resposta e publicar no Instagram da empresa pela conversa, e a única opção pronta era um servidor da comunidade. | API oficial da Meta, com publicação, resposta e agendamento sempre por prévia e código. |
+
 ## O que faz (29 ferramentas)
 
 **Leitura livre:** perfil, posts, detalhe do post com insights, ranking dos melhores posts, stories no ar, comentários (e quais ainda não foram respondidos), marcações, insights da conta, série diária, audiência, pesquisa de hashtag, perfil público de outra conta profissional, cota de publicação, fila de agendados, histórico de ações. Também lê os comentários das Páginas do Facebook.
